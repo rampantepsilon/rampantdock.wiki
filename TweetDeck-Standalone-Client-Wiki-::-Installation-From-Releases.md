@@ -2,7 +2,7 @@
 To install from the Releases, you will need the following:
 * Any Windows or Linux distribution (Windows 10 and Ubuntu 18.04 are the only tested operating systems. However, the app should work on WinXP+ and any other Linux distro)
 * ZIP extracter (if Linux)
-* Most recent Release. Which can be found [https://github.com/rampantepsilon/tweetdeck/releases](here)
+* Most recent Release. Which can be found [here](https://github.com/rampantepsilon/tweetdeck/releases)
 
 ### Windows
 Double-click the .exe file for your release (Starting v3.1.0 will be formatted as tweetdeck-v3.1.0-win32-{bit}.exe) [ia32 for 32-bit systems x64 for 64-bit systems]
