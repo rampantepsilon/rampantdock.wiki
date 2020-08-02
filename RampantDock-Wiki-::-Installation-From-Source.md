@@ -1,4 +1,4 @@
-## TweetDeck Standalone Client - Installation Instructions
+## RampantDock - Installation Instructions
 To install from the Source, you will need the following:
 * Any Windows or Linux distribution (Windows 10 and Ubuntu 18.04 are the only tested operating systems. However, the app should work on WinXP+ and any other Linux distro)
 * npm
@@ -6,9 +6,9 @@ To install from the Source, you will need the following:
 * Command Prompt/Terminal
 
 ### Windows
-In Command Prompt, navigate the folder you want the project to be in. Then, type 'git clone https://github.com/rampantepsilon/tweetdeck.git'. This will copy the source files to a folder called tweetdeck.
+In Command Prompt, navigate the folder you want the project to be in. Then, type 'git clone https://github.com/rampantepsilon/rampantdock.git'. This will copy the source files to a folder called rampantdock.
 
-Once complete, navigate into tweetdeck's folder and type 'npm i'. This will install all of the needed node_modules to run the program.
+Once complete, navigate into rampantdockfolder and type 'npm i'. This will install all of the needed node_modules to run the program.
 
 After that's complete, type 'npm start' to run the application. To create a build from this version, type 'npm run package-win32' (32-bit systems) or 'npm run package-win64' (64-bit systems) this will build .exe files to run the application.
 
